@@ -1,0 +1,5 @@
+UGSM Spielerclient 0.16.34
+
+Der native Start von WoW Retail verwendet jetzt ein dauerhaftes Profil je authentifizierter Serververbindung. WoW übernimmt beim nächsten Start die gespeicherten Grafik-, Fenster- und Toneinstellungen sowie den Kontonamen, wenn „Account speichern“ gewählt wurde.
+
+Nach dem Update die gewünschten Einstellungen einmal in WoW speichern und das Spiel normal beenden. Das Passwort wird wie gewohnt in WoW eingegeben.
