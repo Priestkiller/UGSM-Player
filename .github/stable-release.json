@@ -3,197 +3,417 @@
   "app": "player",
   "repository": "Priestkiller/UGSM-Player",
   "visibility": "public",
-  "version": "0.16.33",
-  "releaseTag": "v0.16.33",
-  "releaseName": "UGSM Spielerclient 0.16.33",
-  "sourceCommit": "6a76a0229a995497e306cea506beed3e7938862b",
-  "notes": "UGSM Spielerclient 0.16.33\n\nUnterstützt Mod Studio 0.4.39: Nach kleinen Enshrouded-Updates werden die tatsächlich verwendeten Datenstrukturen und Quellvorlagen geprüft. Passen sie weiterhin zum festen Kompatibilitätsprofil, ist dafür kein neues Studio-Update erforderlich.\n\nServer und Spielclient müssen denselben Spielbuild verwenden. Inkompatible Strukturen bleiben gesperrt; ältere Studio-Pakete behalten ihre ursprüngliche Verarbeitung. Profile und Wiederherstellungsdaten bleiben erhalten. Nach dem Serverpatch bei geschlossenem Spiel synchronisieren.\n\nFür Spielerclient 0.16.31 oder älter einmalig die Setup.exe dieses Releases verwenden.\n",
+  "version": "0.16.34",
+  "releaseTag": "v0.16.34",
+  "releaseName": "UGSM Spielerclient 0.16.34",
+  "sourceCommit": "89d7824ce4658bd1d06dda37f016c3adc948e1dd",
+  "notes": "UGSM Spielerclient 0.16.34\n\nDer native Start von WoW Retail verwendet jetzt ein dauerhaftes Profil je authentifizierter Serververbindung. WoW übernimmt beim nächsten Start die gespeicherten Grafik-, Fenster- und Toneinstellungen sowie den Kontonamen, wenn „Account speichern“ gewählt wurde.\n\nNach dem Update die gewünschten Einstellungen einmal in WoW speichern und das Spiel normal beenden. Das Passwort wird wie gewohnt in WoW eingegeben.",
   "assets": [
     {
-      "name": "UGSM-Player-0.16.33-Windows-x64.zip",
-      "size": 113169733,
-      "sha256": "08f8c70413a89d4c3443071ec15086007579cd0c6c30dba420bcc63a76e1b707",
+      "name": "UGSM-Player-0.16.34-Windows-x64.zip",
+      "size": 113172575,
+      "sha256": "4d71aace6120512111a901e12a8c4c5da1f6a20a6b4996d5591d63f5372d07eb",
       "parts": [
         {
-          "path": ".github/stable-release-parts/0ab8b8ec71e1a30cf9b3ab617ba7fd660b5a283742af0523b2b38f6bb694feaa.bin",
-          "size": 8388608,
-          "sha256": "0ab8b8ec71e1a30cf9b3ab617ba7fd660b5a283742af0523b2b38f6bb694feaa"
+          "path": ".github/stable-release-parts/037be01c88f3ab1714727da89502347c772e6b0263390d4d5ae8b335f2fd5ada.bin",
+          "size": 3145728,
+          "sha256": "037be01c88f3ab1714727da89502347c772e6b0263390d4d5ae8b335f2fd5ada"
         },
         {
-          "path": ".github/stable-release-parts/c51dac0b24803757b09b789b120515f9ff9c9bd70cf062d50604161c48c98fbe.bin",
-          "size": 8388608,
-          "sha256": "c51dac0b24803757b09b789b120515f9ff9c9bd70cf062d50604161c48c98fbe"
+          "path": ".github/stable-release-parts/f073a1addf13d7939217ef35258bbbcd8bed1050ac1f8f5ff885cd02e21bd2ef.bin",
+          "size": 3145728,
+          "sha256": "f073a1addf13d7939217ef35258bbbcd8bed1050ac1f8f5ff885cd02e21bd2ef"
         },
         {
-          "path": ".github/stable-release-parts/4438b25b969c6efac1fc67d37a7119531916d862461fac760272c790489aaedf.bin",
-          "size": 8388608,
-          "sha256": "4438b25b969c6efac1fc67d37a7119531916d862461fac760272c790489aaedf"
+          "path": ".github/stable-release-parts/ce8a8ecba3bc8c17aa965ea7e0208267018cd031215d3f5500c921e321c20d61.bin",
+          "size": 3145728,
+          "sha256": "ce8a8ecba3bc8c17aa965ea7e0208267018cd031215d3f5500c921e321c20d61"
         },
         {
-          "path": ".github/stable-release-parts/4fa4d96badba12ef86f945dc9ec95c7ff8d10522300a28c15794532416d8bcfb.bin",
-          "size": 8388608,
-          "sha256": "4fa4d96badba12ef86f945dc9ec95c7ff8d10522300a28c15794532416d8bcfb"
+          "path": ".github/stable-release-parts/72d2ee354f37e6642e9c86daf883b09f8336aeb538cb08ba8dc94089b0ad0e3b.bin",
+          "size": 3145728,
+          "sha256": "72d2ee354f37e6642e9c86daf883b09f8336aeb538cb08ba8dc94089b0ad0e3b"
         },
         {
-          "path": ".github/stable-release-parts/1900cd4c931a80982fcb777531471fd9da1b50a644421c93b8eda608b2d2df02.bin",
-          "size": 8388608,
-          "sha256": "1900cd4c931a80982fcb777531471fd9da1b50a644421c93b8eda608b2d2df02"
+          "path": ".github/stable-release-parts/3ba1a9196224c75cc0ec3a27302d65905b7721417d1f3c4be75e6f14abf420d9.bin",
+          "size": 3145728,
+          "sha256": "3ba1a9196224c75cc0ec3a27302d65905b7721417d1f3c4be75e6f14abf420d9"
         },
         {
-          "path": ".github/stable-release-parts/c8a7bad03c473faecc9d9a54595da634c262bb39078875e0423393832f07d283.bin",
-          "size": 8388608,
-          "sha256": "c8a7bad03c473faecc9d9a54595da634c262bb39078875e0423393832f07d283"
+          "path": ".github/stable-release-parts/eecde33eaf6ee5bef011228c06c8b267a616c31824067aaf4e7d8f43f31c7837.bin",
+          "size": 3145728,
+          "sha256": "eecde33eaf6ee5bef011228c06c8b267a616c31824067aaf4e7d8f43f31c7837"
         },
         {
-          "path": ".github/stable-release-parts/4c736e52a8ad2462e81fd4f7627cad7bdabbcce852b319ca16075792ca9e50ef.bin",
-          "size": 8388608,
-          "sha256": "4c736e52a8ad2462e81fd4f7627cad7bdabbcce852b319ca16075792ca9e50ef"
+          "path": ".github/stable-release-parts/3a4ffa2e3b23bfe3b4a6b113f29fae4db74f276ef4dbbf498385d3f6ce52adc5.bin",
+          "size": 3145728,
+          "sha256": "3a4ffa2e3b23bfe3b4a6b113f29fae4db74f276ef4dbbf498385d3f6ce52adc5"
         },
         {
-          "path": ".github/stable-release-parts/382fdca679dfa202aa252d193d1dde2280159d5c1ff08b7a65039d8499294477.bin",
-          "size": 8388608,
-          "sha256": "382fdca679dfa202aa252d193d1dde2280159d5c1ff08b7a65039d8499294477"
+          "path": ".github/stable-release-parts/94ac9fd8ebe638d13cb2458e48388b5e3fcf400194961127557f7c2f52d8e013.bin",
+          "size": 3145728,
+          "sha256": "94ac9fd8ebe638d13cb2458e48388b5e3fcf400194961127557f7c2f52d8e013"
         },
         {
-          "path": ".github/stable-release-parts/724bd245eec7d39bbc25f8d3f2d29f9826408362073ea0d8a7cb295f3bf16f08.bin",
-          "size": 8388608,
-          "sha256": "724bd245eec7d39bbc25f8d3f2d29f9826408362073ea0d8a7cb295f3bf16f08"
+          "path": ".github/stable-release-parts/36cc4a3896f1f3a846d34e518f138b8f0e364a79a18f325febf1deac37e3bdb5.bin",
+          "size": 3145728,
+          "sha256": "36cc4a3896f1f3a846d34e518f138b8f0e364a79a18f325febf1deac37e3bdb5"
         },
         {
-          "path": ".github/stable-release-parts/41e6ac086d59572c9712e89f33b2951b0b69cfb0d38938fd32927ff5c7b75817.bin",
-          "size": 8388608,
-          "sha256": "41e6ac086d59572c9712e89f33b2951b0b69cfb0d38938fd32927ff5c7b75817"
+          "path": ".github/stable-release-parts/1c49555c7adf9e0ebec2b560d66f6be95445ae0935b8aaee7cdc16793ee27514.bin",
+          "size": 3145728,
+          "sha256": "1c49555c7adf9e0ebec2b560d66f6be95445ae0935b8aaee7cdc16793ee27514"
         },
         {
-          "path": ".github/stable-release-parts/28dacafe81e39d08af88b1ff444253cdff213832731a16b0c44c85df785f35cb.bin",
-          "size": 8388608,
-          "sha256": "28dacafe81e39d08af88b1ff444253cdff213832731a16b0c44c85df785f35cb"
+          "path": ".github/stable-release-parts/311615fff443ddea6e99a3934547e86dba4352fb421a0635c87dc3488fe2ab62.bin",
+          "size": 3145728,
+          "sha256": "311615fff443ddea6e99a3934547e86dba4352fb421a0635c87dc3488fe2ab62"
         },
         {
-          "path": ".github/stable-release-parts/9ccd3135d4b1160b47b992345bea3d7b8f26092c6515aea88d9d616ed3615d4e.bin",
-          "size": 8388608,
-          "sha256": "9ccd3135d4b1160b47b992345bea3d7b8f26092c6515aea88d9d616ed3615d4e"
+          "path": ".github/stable-release-parts/02f6b7b7bf07a893067f83b31d9fd4aae15124d21a3d301ac2475b33a4a0577d.bin",
+          "size": 3145728,
+          "sha256": "02f6b7b7bf07a893067f83b31d9fd4aae15124d21a3d301ac2475b33a4a0577d"
         },
         {
-          "path": ".github/stable-release-parts/18b1e1edd932d52afcad91b1c9dbb308dc813765979fe3573ea808f2270483f8.bin",
-          "size": 8388608,
-          "sha256": "18b1e1edd932d52afcad91b1c9dbb308dc813765979fe3573ea808f2270483f8"
+          "path": ".github/stable-release-parts/23517a8ff33e197d64eba99950a297ed6a6322e050b092c8f5b6efa70126dc25.bin",
+          "size": 3145728,
+          "sha256": "23517a8ff33e197d64eba99950a297ed6a6322e050b092c8f5b6efa70126dc25"
         },
         {
-          "path": ".github/stable-release-parts/483d0f7ccd707d7c94a03e53676d6cb92e16d117c5e9039d561dc05f60fa31bc.bin",
-          "size": 4117829,
-          "sha256": "483d0f7ccd707d7c94a03e53676d6cb92e16d117c5e9039d561dc05f60fa31bc"
+          "path": ".github/stable-release-parts/ca7093eb79cc4b31fb4b3d3f9bbadae7d31d7c0e9e582c4a777b771b31f82ad2.bin",
+          "size": 3145728,
+          "sha256": "ca7093eb79cc4b31fb4b3d3f9bbadae7d31d7c0e9e582c4a777b771b31f82ad2"
+        },
+        {
+          "path": ".github/stable-release-parts/eaf9bbcb01786faf9467d308d6408747eab3fb1e0b3ffd0e9efc197548bf7864.bin",
+          "size": 3145728,
+          "sha256": "eaf9bbcb01786faf9467d308d6408747eab3fb1e0b3ffd0e9efc197548bf7864"
+        },
+        {
+          "path": ".github/stable-release-parts/967d232b7a745f906f462362044ccf8dedf78d34bd28f77d12573189fa2a445d.bin",
+          "size": 3145728,
+          "sha256": "967d232b7a745f906f462362044ccf8dedf78d34bd28f77d12573189fa2a445d"
+        },
+        {
+          "path": ".github/stable-release-parts/dcf0c00005c63628b44317140bfcdf1318c6b757b322a6b4c3bbc2c6ab479d16.bin",
+          "size": 3145728,
+          "sha256": "dcf0c00005c63628b44317140bfcdf1318c6b757b322a6b4c3bbc2c6ab479d16"
+        },
+        {
+          "path": ".github/stable-release-parts/491a38fa5a346773d881f02b18a78008042cc450930bb077b0419f4c8ef4ff84.bin",
+          "size": 3145728,
+          "sha256": "491a38fa5a346773d881f02b18a78008042cc450930bb077b0419f4c8ef4ff84"
+        },
+        {
+          "path": ".github/stable-release-parts/91c7b4ea2e274d9a2f24f31b5f5e6ddcd12b6dcb230e2e2a66e7f1359b0f2777.bin",
+          "size": 3145728,
+          "sha256": "91c7b4ea2e274d9a2f24f31b5f5e6ddcd12b6dcb230e2e2a66e7f1359b0f2777"
+        },
+        {
+          "path": ".github/stable-release-parts/c5ee39d009c21077ed57e7917a4a8512047a0729abf2b8e5610327379c845fe0.bin",
+          "size": 3145728,
+          "sha256": "c5ee39d009c21077ed57e7917a4a8512047a0729abf2b8e5610327379c845fe0"
+        },
+        {
+          "path": ".github/stable-release-parts/1ee7d456a4e872ed41ccdeb6df241d43c5e1069aeceba435119652f54cf08215.bin",
+          "size": 3145728,
+          "sha256": "1ee7d456a4e872ed41ccdeb6df241d43c5e1069aeceba435119652f54cf08215"
+        },
+        {
+          "path": ".github/stable-release-parts/1fc64e1dea93c11c40394677dee38310c870e6fe0871e8c4fc6154bb7f4cfcba.bin",
+          "size": 3145728,
+          "sha256": "1fc64e1dea93c11c40394677dee38310c870e6fe0871e8c4fc6154bb7f4cfcba"
+        },
+        {
+          "path": ".github/stable-release-parts/4789368d6313cfa1b83acbcead9ba556eb126b9f87bee84152005c80e546f794.bin",
+          "size": 3145728,
+          "sha256": "4789368d6313cfa1b83acbcead9ba556eb126b9f87bee84152005c80e546f794"
+        },
+        {
+          "path": ".github/stable-release-parts/2a0ac8a5988511242e5675c2e3cc008e320984529646565d6ab60313941ca8f9.bin",
+          "size": 3145728,
+          "sha256": "2a0ac8a5988511242e5675c2e3cc008e320984529646565d6ab60313941ca8f9"
+        },
+        {
+          "path": ".github/stable-release-parts/b502aae7f968d8d2fcde137089aeb43f6bea80d634962a33c541511c2600b369.bin",
+          "size": 3145728,
+          "sha256": "b502aae7f968d8d2fcde137089aeb43f6bea80d634962a33c541511c2600b369"
+        },
+        {
+          "path": ".github/stable-release-parts/93f7e53bb5d25df3a5a330c810c4c831c236d12562e7bb93dc352edcce35b702.bin",
+          "size": 3145728,
+          "sha256": "93f7e53bb5d25df3a5a330c810c4c831c236d12562e7bb93dc352edcce35b702"
+        },
+        {
+          "path": ".github/stable-release-parts/69f8bf5544b3b357654129786db6c2fe0ffc1a170c39b250d2861a32577f0337.bin",
+          "size": 3145728,
+          "sha256": "69f8bf5544b3b357654129786db6c2fe0ffc1a170c39b250d2861a32577f0337"
+        },
+        {
+          "path": ".github/stable-release-parts/c4feb5748e57bec85a5505630babeb9d24b80165314c7c2d24dfebc43452ef75.bin",
+          "size": 3145728,
+          "sha256": "c4feb5748e57bec85a5505630babeb9d24b80165314c7c2d24dfebc43452ef75"
+        },
+        {
+          "path": ".github/stable-release-parts/f7f0a310252cf961a984b9b8a4b3dee4a84885c32e734a190a916182e70b0e05.bin",
+          "size": 3145728,
+          "sha256": "f7f0a310252cf961a984b9b8a4b3dee4a84885c32e734a190a916182e70b0e05"
+        },
+        {
+          "path": ".github/stable-release-parts/8cc1bf027704f57c93ee26c86da7879f110940d07bb9b8ebd7858897e786db4f.bin",
+          "size": 3145728,
+          "sha256": "8cc1bf027704f57c93ee26c86da7879f110940d07bb9b8ebd7858897e786db4f"
+        },
+        {
+          "path": ".github/stable-release-parts/5a8548697931d8789d679e2f6bd95ce2ccd9dc2c0461437be10d0895d7d0281d.bin",
+          "size": 3145728,
+          "sha256": "5a8548697931d8789d679e2f6bd95ce2ccd9dc2c0461437be10d0895d7d0281d"
+        },
+        {
+          "path": ".github/stable-release-parts/511f145143a3df55ea002dc81459a070ce0e6a79c88b998934a3a3edd4bd7f78.bin",
+          "size": 3145728,
+          "sha256": "511f145143a3df55ea002dc81459a070ce0e6a79c88b998934a3a3edd4bd7f78"
+        },
+        {
+          "path": ".github/stable-release-parts/76ff7ab28cf31aedeab11c579e4850fa9292c587997a86394eb1210114651415.bin",
+          "size": 3145728,
+          "sha256": "76ff7ab28cf31aedeab11c579e4850fa9292c587997a86394eb1210114651415"
+        },
+        {
+          "path": ".github/stable-release-parts/c7018123a2c55cf2c5e2707f30b4993d73fec82d3e088db6197256a6c634c83e.bin",
+          "size": 3145728,
+          "sha256": "c7018123a2c55cf2c5e2707f30b4993d73fec82d3e088db6197256a6c634c83e"
+        },
+        {
+          "path": ".github/stable-release-parts/27bccc181abd09d85dd349eab8810bad6c9c626d9a38ae15b862e94b19d4a34e.bin",
+          "size": 3145728,
+          "sha256": "27bccc181abd09d85dd349eab8810bad6c9c626d9a38ae15b862e94b19d4a34e"
+        },
+        {
+          "path": ".github/stable-release-parts/306d199b87be4c21d03afbffa1c4d8cda303b00448770143ce693c26671799e2.bin",
+          "size": 3072095,
+          "sha256": "306d199b87be4c21d03afbffa1c4d8cda303b00448770143ce693c26671799e2"
         }
       ]
     },
     {
-      "name": "UGSM-Player-0.16.33-Setup.exe",
-      "size": 113252864,
-      "sha256": "4007ded12d8128a84b88550f5f798c6e98c10f015ae1c1130f95295db38f6b81",
+      "name": "UGSM-Player-0.16.34-Setup.exe",
+      "size": 113255424,
+      "sha256": "8e2972188f1983f57211c956f2ddae83f931179795a57e43610b3b722edb9eea",
       "parts": [
         {
-          "path": ".github/stable-release-parts/6285f21bc771740110943b9617912647f7fc7b81390914039b8019e9ed0aa53f.bin",
+          "path": ".github/stable-release-parts/51137ae2f803b40c42fa118659c950b71683a66481e7c53311dfdba6a625f7b1.bin",
           "size": 39572,
-          "sha256": "6285f21bc771740110943b9617912647f7fc7b81390914039b8019e9ed0aa53f"
+          "sha256": "51137ae2f803b40c42fa118659c950b71683a66481e7c53311dfdba6a625f7b1"
         },
         {
-          "path": ".github/stable-release-parts/0ab8b8ec71e1a30cf9b3ab617ba7fd660b5a283742af0523b2b38f6bb694feaa.bin",
-          "size": 8388608,
-          "sha256": "0ab8b8ec71e1a30cf9b3ab617ba7fd660b5a283742af0523b2b38f6bb694feaa"
+          "path": ".github/stable-release-parts/037be01c88f3ab1714727da89502347c772e6b0263390d4d5ae8b335f2fd5ada.bin",
+          "size": 3145728,
+          "sha256": "037be01c88f3ab1714727da89502347c772e6b0263390d4d5ae8b335f2fd5ada"
         },
         {
-          "path": ".github/stable-release-parts/c51dac0b24803757b09b789b120515f9ff9c9bd70cf062d50604161c48c98fbe.bin",
-          "size": 8388608,
-          "sha256": "c51dac0b24803757b09b789b120515f9ff9c9bd70cf062d50604161c48c98fbe"
+          "path": ".github/stable-release-parts/f073a1addf13d7939217ef35258bbbcd8bed1050ac1f8f5ff885cd02e21bd2ef.bin",
+          "size": 3145728,
+          "sha256": "f073a1addf13d7939217ef35258bbbcd8bed1050ac1f8f5ff885cd02e21bd2ef"
         },
         {
-          "path": ".github/stable-release-parts/4438b25b969c6efac1fc67d37a7119531916d862461fac760272c790489aaedf.bin",
-          "size": 8388608,
-          "sha256": "4438b25b969c6efac1fc67d37a7119531916d862461fac760272c790489aaedf"
+          "path": ".github/stable-release-parts/ce8a8ecba3bc8c17aa965ea7e0208267018cd031215d3f5500c921e321c20d61.bin",
+          "size": 3145728,
+          "sha256": "ce8a8ecba3bc8c17aa965ea7e0208267018cd031215d3f5500c921e321c20d61"
         },
         {
-          "path": ".github/stable-release-parts/4fa4d96badba12ef86f945dc9ec95c7ff8d10522300a28c15794532416d8bcfb.bin",
-          "size": 8388608,
-          "sha256": "4fa4d96badba12ef86f945dc9ec95c7ff8d10522300a28c15794532416d8bcfb"
+          "path": ".github/stable-release-parts/72d2ee354f37e6642e9c86daf883b09f8336aeb538cb08ba8dc94089b0ad0e3b.bin",
+          "size": 3145728,
+          "sha256": "72d2ee354f37e6642e9c86daf883b09f8336aeb538cb08ba8dc94089b0ad0e3b"
         },
         {
-          "path": ".github/stable-release-parts/1900cd4c931a80982fcb777531471fd9da1b50a644421c93b8eda608b2d2df02.bin",
-          "size": 8388608,
-          "sha256": "1900cd4c931a80982fcb777531471fd9da1b50a644421c93b8eda608b2d2df02"
+          "path": ".github/stable-release-parts/3ba1a9196224c75cc0ec3a27302d65905b7721417d1f3c4be75e6f14abf420d9.bin",
+          "size": 3145728,
+          "sha256": "3ba1a9196224c75cc0ec3a27302d65905b7721417d1f3c4be75e6f14abf420d9"
         },
         {
-          "path": ".github/stable-release-parts/c8a7bad03c473faecc9d9a54595da634c262bb39078875e0423393832f07d283.bin",
-          "size": 8388608,
-          "sha256": "c8a7bad03c473faecc9d9a54595da634c262bb39078875e0423393832f07d283"
+          "path": ".github/stable-release-parts/eecde33eaf6ee5bef011228c06c8b267a616c31824067aaf4e7d8f43f31c7837.bin",
+          "size": 3145728,
+          "sha256": "eecde33eaf6ee5bef011228c06c8b267a616c31824067aaf4e7d8f43f31c7837"
         },
         {
-          "path": ".github/stable-release-parts/4c736e52a8ad2462e81fd4f7627cad7bdabbcce852b319ca16075792ca9e50ef.bin",
-          "size": 8388608,
-          "sha256": "4c736e52a8ad2462e81fd4f7627cad7bdabbcce852b319ca16075792ca9e50ef"
+          "path": ".github/stable-release-parts/3a4ffa2e3b23bfe3b4a6b113f29fae4db74f276ef4dbbf498385d3f6ce52adc5.bin",
+          "size": 3145728,
+          "sha256": "3a4ffa2e3b23bfe3b4a6b113f29fae4db74f276ef4dbbf498385d3f6ce52adc5"
         },
         {
-          "path": ".github/stable-release-parts/382fdca679dfa202aa252d193d1dde2280159d5c1ff08b7a65039d8499294477.bin",
-          "size": 8388608,
-          "sha256": "382fdca679dfa202aa252d193d1dde2280159d5c1ff08b7a65039d8499294477"
+          "path": ".github/stable-release-parts/94ac9fd8ebe638d13cb2458e48388b5e3fcf400194961127557f7c2f52d8e013.bin",
+          "size": 3145728,
+          "sha256": "94ac9fd8ebe638d13cb2458e48388b5e3fcf400194961127557f7c2f52d8e013"
         },
         {
-          "path": ".github/stable-release-parts/724bd245eec7d39bbc25f8d3f2d29f9826408362073ea0d8a7cb295f3bf16f08.bin",
-          "size": 8388608,
-          "sha256": "724bd245eec7d39bbc25f8d3f2d29f9826408362073ea0d8a7cb295f3bf16f08"
+          "path": ".github/stable-release-parts/36cc4a3896f1f3a846d34e518f138b8f0e364a79a18f325febf1deac37e3bdb5.bin",
+          "size": 3145728,
+          "sha256": "36cc4a3896f1f3a846d34e518f138b8f0e364a79a18f325febf1deac37e3bdb5"
         },
         {
-          "path": ".github/stable-release-parts/41e6ac086d59572c9712e89f33b2951b0b69cfb0d38938fd32927ff5c7b75817.bin",
-          "size": 8388608,
-          "sha256": "41e6ac086d59572c9712e89f33b2951b0b69cfb0d38938fd32927ff5c7b75817"
+          "path": ".github/stable-release-parts/1c49555c7adf9e0ebec2b560d66f6be95445ae0935b8aaee7cdc16793ee27514.bin",
+          "size": 3145728,
+          "sha256": "1c49555c7adf9e0ebec2b560d66f6be95445ae0935b8aaee7cdc16793ee27514"
         },
         {
-          "path": ".github/stable-release-parts/28dacafe81e39d08af88b1ff444253cdff213832731a16b0c44c85df785f35cb.bin",
-          "size": 8388608,
-          "sha256": "28dacafe81e39d08af88b1ff444253cdff213832731a16b0c44c85df785f35cb"
+          "path": ".github/stable-release-parts/311615fff443ddea6e99a3934547e86dba4352fb421a0635c87dc3488fe2ab62.bin",
+          "size": 3145728,
+          "sha256": "311615fff443ddea6e99a3934547e86dba4352fb421a0635c87dc3488fe2ab62"
         },
         {
-          "path": ".github/stable-release-parts/9ccd3135d4b1160b47b992345bea3d7b8f26092c6515aea88d9d616ed3615d4e.bin",
-          "size": 8388608,
-          "sha256": "9ccd3135d4b1160b47b992345bea3d7b8f26092c6515aea88d9d616ed3615d4e"
+          "path": ".github/stable-release-parts/02f6b7b7bf07a893067f83b31d9fd4aae15124d21a3d301ac2475b33a4a0577d.bin",
+          "size": 3145728,
+          "sha256": "02f6b7b7bf07a893067f83b31d9fd4aae15124d21a3d301ac2475b33a4a0577d"
         },
         {
-          "path": ".github/stable-release-parts/18b1e1edd932d52afcad91b1c9dbb308dc813765979fe3573ea808f2270483f8.bin",
-          "size": 8388608,
-          "sha256": "18b1e1edd932d52afcad91b1c9dbb308dc813765979fe3573ea808f2270483f8"
+          "path": ".github/stable-release-parts/23517a8ff33e197d64eba99950a297ed6a6322e050b092c8f5b6efa70126dc25.bin",
+          "size": 3145728,
+          "sha256": "23517a8ff33e197d64eba99950a297ed6a6322e050b092c8f5b6efa70126dc25"
         },
         {
-          "path": ".github/stable-release-parts/483d0f7ccd707d7c94a03e53676d6cb92e16d117c5e9039d561dc05f60fa31bc.bin",
-          "size": 4117829,
-          "sha256": "483d0f7ccd707d7c94a03e53676d6cb92e16d117c5e9039d561dc05f60fa31bc"
+          "path": ".github/stable-release-parts/ca7093eb79cc4b31fb4b3d3f9bbadae7d31d7c0e9e582c4a777b771b31f82ad2.bin",
+          "size": 3145728,
+          "sha256": "ca7093eb79cc4b31fb4b3d3f9bbadae7d31d7c0e9e582c4a777b771b31f82ad2"
         },
         {
-          "path": ".github/stable-release-parts/c26524dcf721bbf745afd98607c62afd23dbe9bee449a59f0cb66a861e22d790.bin",
-          "size": 43559,
-          "sha256": "c26524dcf721bbf745afd98607c62afd23dbe9bee449a59f0cb66a861e22d790"
+          "path": ".github/stable-release-parts/eaf9bbcb01786faf9467d308d6408747eab3fb1e0b3ffd0e9efc197548bf7864.bin",
+          "size": 3145728,
+          "sha256": "eaf9bbcb01786faf9467d308d6408747eab3fb1e0b3ffd0e9efc197548bf7864"
+        },
+        {
+          "path": ".github/stable-release-parts/967d232b7a745f906f462362044ccf8dedf78d34bd28f77d12573189fa2a445d.bin",
+          "size": 3145728,
+          "sha256": "967d232b7a745f906f462362044ccf8dedf78d34bd28f77d12573189fa2a445d"
+        },
+        {
+          "path": ".github/stable-release-parts/dcf0c00005c63628b44317140bfcdf1318c6b757b322a6b4c3bbc2c6ab479d16.bin",
+          "size": 3145728,
+          "sha256": "dcf0c00005c63628b44317140bfcdf1318c6b757b322a6b4c3bbc2c6ab479d16"
+        },
+        {
+          "path": ".github/stable-release-parts/491a38fa5a346773d881f02b18a78008042cc450930bb077b0419f4c8ef4ff84.bin",
+          "size": 3145728,
+          "sha256": "491a38fa5a346773d881f02b18a78008042cc450930bb077b0419f4c8ef4ff84"
+        },
+        {
+          "path": ".github/stable-release-parts/91c7b4ea2e274d9a2f24f31b5f5e6ddcd12b6dcb230e2e2a66e7f1359b0f2777.bin",
+          "size": 3145728,
+          "sha256": "91c7b4ea2e274d9a2f24f31b5f5e6ddcd12b6dcb230e2e2a66e7f1359b0f2777"
+        },
+        {
+          "path": ".github/stable-release-parts/c5ee39d009c21077ed57e7917a4a8512047a0729abf2b8e5610327379c845fe0.bin",
+          "size": 3145728,
+          "sha256": "c5ee39d009c21077ed57e7917a4a8512047a0729abf2b8e5610327379c845fe0"
+        },
+        {
+          "path": ".github/stable-release-parts/1ee7d456a4e872ed41ccdeb6df241d43c5e1069aeceba435119652f54cf08215.bin",
+          "size": 3145728,
+          "sha256": "1ee7d456a4e872ed41ccdeb6df241d43c5e1069aeceba435119652f54cf08215"
+        },
+        {
+          "path": ".github/stable-release-parts/1fc64e1dea93c11c40394677dee38310c870e6fe0871e8c4fc6154bb7f4cfcba.bin",
+          "size": 3145728,
+          "sha256": "1fc64e1dea93c11c40394677dee38310c870e6fe0871e8c4fc6154bb7f4cfcba"
+        },
+        {
+          "path": ".github/stable-release-parts/4789368d6313cfa1b83acbcead9ba556eb126b9f87bee84152005c80e546f794.bin",
+          "size": 3145728,
+          "sha256": "4789368d6313cfa1b83acbcead9ba556eb126b9f87bee84152005c80e546f794"
+        },
+        {
+          "path": ".github/stable-release-parts/2a0ac8a5988511242e5675c2e3cc008e320984529646565d6ab60313941ca8f9.bin",
+          "size": 3145728,
+          "sha256": "2a0ac8a5988511242e5675c2e3cc008e320984529646565d6ab60313941ca8f9"
+        },
+        {
+          "path": ".github/stable-release-parts/b502aae7f968d8d2fcde137089aeb43f6bea80d634962a33c541511c2600b369.bin",
+          "size": 3145728,
+          "sha256": "b502aae7f968d8d2fcde137089aeb43f6bea80d634962a33c541511c2600b369"
+        },
+        {
+          "path": ".github/stable-release-parts/93f7e53bb5d25df3a5a330c810c4c831c236d12562e7bb93dc352edcce35b702.bin",
+          "size": 3145728,
+          "sha256": "93f7e53bb5d25df3a5a330c810c4c831c236d12562e7bb93dc352edcce35b702"
+        },
+        {
+          "path": ".github/stable-release-parts/69f8bf5544b3b357654129786db6c2fe0ffc1a170c39b250d2861a32577f0337.bin",
+          "size": 3145728,
+          "sha256": "69f8bf5544b3b357654129786db6c2fe0ffc1a170c39b250d2861a32577f0337"
+        },
+        {
+          "path": ".github/stable-release-parts/c4feb5748e57bec85a5505630babeb9d24b80165314c7c2d24dfebc43452ef75.bin",
+          "size": 3145728,
+          "sha256": "c4feb5748e57bec85a5505630babeb9d24b80165314c7c2d24dfebc43452ef75"
+        },
+        {
+          "path": ".github/stable-release-parts/f7f0a310252cf961a984b9b8a4b3dee4a84885c32e734a190a916182e70b0e05.bin",
+          "size": 3145728,
+          "sha256": "f7f0a310252cf961a984b9b8a4b3dee4a84885c32e734a190a916182e70b0e05"
+        },
+        {
+          "path": ".github/stable-release-parts/8cc1bf027704f57c93ee26c86da7879f110940d07bb9b8ebd7858897e786db4f.bin",
+          "size": 3145728,
+          "sha256": "8cc1bf027704f57c93ee26c86da7879f110940d07bb9b8ebd7858897e786db4f"
+        },
+        {
+          "path": ".github/stable-release-parts/5a8548697931d8789d679e2f6bd95ce2ccd9dc2c0461437be10d0895d7d0281d.bin",
+          "size": 3145728,
+          "sha256": "5a8548697931d8789d679e2f6bd95ce2ccd9dc2c0461437be10d0895d7d0281d"
+        },
+        {
+          "path": ".github/stable-release-parts/511f145143a3df55ea002dc81459a070ce0e6a79c88b998934a3a3edd4bd7f78.bin",
+          "size": 3145728,
+          "sha256": "511f145143a3df55ea002dc81459a070ce0e6a79c88b998934a3a3edd4bd7f78"
+        },
+        {
+          "path": ".github/stable-release-parts/76ff7ab28cf31aedeab11c579e4850fa9292c587997a86394eb1210114651415.bin",
+          "size": 3145728,
+          "sha256": "76ff7ab28cf31aedeab11c579e4850fa9292c587997a86394eb1210114651415"
+        },
+        {
+          "path": ".github/stable-release-parts/c7018123a2c55cf2c5e2707f30b4993d73fec82d3e088db6197256a6c634c83e.bin",
+          "size": 3145728,
+          "sha256": "c7018123a2c55cf2c5e2707f30b4993d73fec82d3e088db6197256a6c634c83e"
+        },
+        {
+          "path": ".github/stable-release-parts/27bccc181abd09d85dd349eab8810bad6c9c626d9a38ae15b862e94b19d4a34e.bin",
+          "size": 3145728,
+          "sha256": "27bccc181abd09d85dd349eab8810bad6c9c626d9a38ae15b862e94b19d4a34e"
+        },
+        {
+          "path": ".github/stable-release-parts/306d199b87be4c21d03afbffa1c4d8cda303b00448770143ce693c26671799e2.bin",
+          "size": 3072095,
+          "sha256": "306d199b87be4c21d03afbffa1c4d8cda303b00448770143ce693c26671799e2"
+        },
+        {
+          "path": ".github/stable-release-parts/e43a2e0fd860805817bc28b1b90eea854b56c3663ccd0c7fb0aad0cb358cce5f.bin",
+          "size": 43277,
+          "sha256": "e43a2e0fd860805817bc28b1b90eea854b56c3663ccd0c7fb0aad0cb358cce5f"
         }
       ]
     },
     {
       "name": "RELEASE-NOTES.txt",
-      "size": 655,
-      "sha256": "b24dba08ce9c663883987a18dec9f8e98ae4911d66f86769535077fbd66f4286",
+      "size": 449,
+      "sha256": "366509951445685cb99f1ca94a10545a778b29f631fd12c6665eda6ebf4038ba",
       "parts": [
         {
-          "path": ".github/stable-release-parts/b24dba08ce9c663883987a18dec9f8e98ae4911d66f86769535077fbd66f4286.bin",
-          "size": 655,
-          "sha256": "b24dba08ce9c663883987a18dec9f8e98ae4911d66f86769535077fbd66f4286"
+          "path": ".github/stable-release-parts/366509951445685cb99f1ca94a10545a778b29f631fd12c6665eda6ebf4038ba.bin",
+          "size": 449,
+          "sha256": "366509951445685cb99f1ca94a10545a778b29f631fd12c6665eda6ebf4038ba"
         }
       ]
     },
     {
       "name": "SHA256SUMS.txt",
-      "size": 282,
-      "sha256": "624d6cf8d2b0357019e7f33c0a28741ce85ea2cb57ee6088501ae1fcf6407a45",
+      "size": 285,
+      "sha256": "df9d951ade70260d16d6adebf73caa04759dd5ed2e882cb48e7638014921b27f",
       "parts": [
         {
-          "path": ".github/stable-release-parts/624d6cf8d2b0357019e7f33c0a28741ce85ea2cb57ee6088501ae1fcf6407a45.bin",
-          "size": 282,
-          "sha256": "624d6cf8d2b0357019e7f33c0a28741ce85ea2cb57ee6088501ae1fcf6407a45"
+          "path": ".github/stable-release-parts/df9d951ade70260d16d6adebf73caa04759dd5ed2e882cb48e7638014921b27f.bin",
+          "size": 285,
+          "sha256": "df9d951ade70260d16d6adebf73caa04759dd5ed2e882cb48e7638014921b27f"
         }
       ]
     }
